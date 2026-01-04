@@ -1,0 +1,10 @@
+selenium
+beautifulsoup4
+lxml
+python-docx
+langgraph
+langchain
+groq
+grandalf
+graphviz
+pygraphviz

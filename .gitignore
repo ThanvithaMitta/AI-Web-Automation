@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Secrets
+.env
+config.xml
+
+# Evidence & outputs
+evidence/
+*.png
+*.docx
+
+# OS
+.DS_Store
+Thumbs.db
